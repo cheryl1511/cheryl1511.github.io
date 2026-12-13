@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MediaGrab</title>
+  <meta name="description" content="Privacy Policy for MediaGrab for iPhone and iPad. 100% on-device processing, no developer servers, no accounts, no tracking." />
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+  <style>
+    :root {
+      --bg: #fbfbfd;
+      --bg-elevated: #ffffff;
+      --bg-subtle: #f5f5f7;
+      --nav-bg: rgba(251, 251, 253, 0.78);
+      --text: #1d1d1f;
+      --text-secondary: #515154;
+      --muted: #86868b;
+      --border: rgba(0, 0, 0, 0.08);
+      --border-strong: rgba(0, 0, 0, 0.14);
+      --accent: #0071e3;
+      --accent-hover: #0077ed;
+      --accent-soft: rgba(0, 113, 227, 0.1);
+      --green: #15803d;
+      --green-soft: rgba(21, 128, 61, 0.1);
+      --green-dot: #22c55e;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.05);
+      --hero-glow-1: rgba(0, 113, 227, 0.13);
+      --hero-glow-2: rgba(48, 209, 88, 0.09);
+      --code-bg: #f0f0f5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --bg-elevated: #141417;
+        --bg-subtle: #1c1c21;
+        --nav-bg: rgba(9, 9, 11, 0.76);
+        --text: #f5f5f7;
+        --text-secondary: #c7c7cc;
+        --muted: #8e8e93;
+        --border: rgba(255, 255, 255, 0.09);
+        --border-strong: rgba(255, 255, 255, 0.16);
+        --accent: #2997ff;
+        --accent-hover: #47a6ff;
+        --accent-soft: rgba(41, 151, 255, 0.15);
+        --green: #30d158;
+        --green-soft: rgba(48, 209, 88, 0.14);
+        --green-dot: #30d158;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+        --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.45);
+        --hero-glow-1: rgba(41, 151, 255, 0.18);
+        --hero-glow-2: rgba(48, 209, 88, 0.11);
+        --code-bg: #23232a;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Ambient top gradient */
+    .ambient {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 460px;
+      background:
+        radial-gradient(60% 90% at 20% 0%, var(--hero-glow-1), transparent 70%),
+        radial-gradient(50% 80% at 85% 10%, var(--hero-glow-2), transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Sticky glass nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(18px);
+      -webkit-backdrop-filter: saturate(180%) blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: -0.015em;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #0071e3 0%, #34aadc 100%);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(0, 113, 227, 0.3);
+      flex-shrink: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 5px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .lang-switch button:hover:not(.active) {
+      color: var(--text);
+    }
+
+    .lang-switch button.active {
+      background: var(--bg-elevated);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Main container */
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 52px 20px 88px;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 44px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      border: 1px solid rgba(48, 209, 88, 0.22);
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green-dot);
+      box-shadow: 0 0 0 3px rgba(48, 209, 88, 0.22);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.85rem);
+      line-height: 1.12;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+    }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      margin: 0 0 14px;
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* At a glance 4-card grid */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .highlight-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    .hi-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .hi-icon.green {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .highlight-card h3 {
+      margin: 0 0 4px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Policy sections */
+    .sections {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 22px 18px;
+      }
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      margin: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--code-bg);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    /* Custom clean list */
+    .clean-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.85;
+    }
+
+    /* Permissions grid */
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 600px) {
+      .perm-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .perm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+    }
+
+    .perm-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .perm-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .perm-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* Contact card */
+    .contact-card {
+      margin-top: 24px;
+      background: linear-gradient(135deg, var(--accent-soft), var(--bg-elevated) 65%);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .contact-card h2 {
+      margin-bottom: 6px;
+    }
+
+    .contact-card p {
+      margin: 0;
+      max-width: 460px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+      text-decoration: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    @media print {
+      .topbar, .ambient, .btn-primary { display: none !important; }
+      .card, .highlight-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="#">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v12" />
+            <path d="m7 10 5 5 5-5" />
+            <path d="M5 20h14" />
+          </svg>
+        </span>
+        <span>MediaGrab</span>
+      </a>
+
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" type="button" onclick="setLang('en', true)">English</button>
+        <button id="btn-vi" type="button" onclick="setLang('vi', true)">Tiếng Việt</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ENGLISH -->
+    <article id="content-en">
+      <header class="hero">
+        <div class="pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span>Private by Design · Data Not Collected</span>
+        </div>
+        <h1>Privacy Policy</h1>
+        <p class="hero-sub">
+          MediaGrab has no servers of its own, requires no account, and runs 100% on your iPhone and iPad.
+        </p>
+        <div class="updated">Last updated: December 13, 2026</div>
+      </header>
+
+      <section class="highlights" aria-label="Privacy highlights">
+        <div class="highlight-card">
+          <div class="hi-icon green" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <h3>Zero Data Collected</h3>
+            <p>No sign-ups, no personal identifiers, no cloud sync of your links or files.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3" />
+              <rect x="9" y="9" width="6" height="6" rx="1" />
+              <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+            </svg>
+          </div>
+          <div>
+            <h3>100% On-Device</h3>
+            <p>Page scanning, HLS assembly, and AVFoundation remuxing happen locally.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <div>
+            <h3>No Safari Cookies Sent</h3>
+            <p>MediaGrab never reads or transmits your Safari cookies or login sessions.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon green" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94" />
+              <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19" />
+              <line x1="1" y1="1" x2="23" y2="23" />
+            </svg>
+          </div>
+          <div>
+            <h3>No Ads or Trackers</h3>
+            <p>Zero advertising SDKs, analytics trackers, or third-party data sharing.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="sections">
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">1</span>
+            <h2>Data Stored Locally on Your Device</h2>
+          </div>
+          <p>All app data remains strictly on your iPhone or iPad and is never transmitted to us:</p>
+          <ul class="clean-list">
+            <li><strong>Downloaded files &amp; library:</strong> Saved media files, download history, and per-site preferences (format, quality, and filters) stay in your local app storage and are accessible via the iOS Files app.</li>
+            <li><strong>Free download quota counter:</strong> The count of free downloads used per website is stored locally in App Group storage and the iOS Keychain so it persists across reinstalls. It never leaves your device.</li>
+            <li><strong>Diagnostics log:</strong> Keeps a local record of the last 50 scans (with everything after <code>?</code> stripped from URLs) for troubleshooting. It is never uploaded automatically and only leaves your device if you explicitly tap Share.</li>
+            <li><strong>In-app browser data:</strong> Bookmarks and browsing history (up to 100 recent pages) stay on-device and can be disabled or cleared anytime under <em>Bookmarks &amp; History</em>. Cookies and sign-in sessions in the in-app browser are cleared automatically when the app quits and are never shared with Safari.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">2</span>
+            <h2>Network Connections</h2>
+          </div>
+          <p>MediaGrab connects directly from your device only to the following destinations:</p>
+          <ul class="clean-list">
+            <li><strong>Websites you choose to scan or download from:</strong> When you tap the Safari extension, share a link, paste a URL, or browse in-app, MediaGrab fetches the page and its media directly from those third-party hosts—without your Safari cookies or login credentials.</li>
+            <li><strong>Recipe pack updates (GitHub Releases):</strong> Periodically downloads Ed25519-signed parser updates over HTTPS so supported sites keep working. These are plain file downloads containing no personal data or device identifiers.</li>
+            <li><strong>In-App Purchases (Apple StoreKit):</strong> Purchases, trials, and restorations for MediaGrab Pro are handled exclusively by Apple. We never see or store your payment information or Apple Account.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">3</span>
+            <h2>Device Permissions</h2>
+          </div>
+          <div class="perm-grid">
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Safari Web Extension</span>
+                <span class="perm-tag">On Tap</span>
+              </div>
+              <p class="perm-desc">Reads the active webpage only when you tap the MediaGrab icon in Safari.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Photos Library</span>
+                <span class="perm-tag">Add-Only</span>
+              </div>
+              <p class="perm-desc">Used strictly to save downloaded photos and videos when you ask. Never reads your existing library.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Clipboard</span>
+                <span class="perm-tag">Optional</span>
+              </div>
+              <p class="perm-desc">Checks via iOS pattern detection if the clipboard looks like a URL; reads content only when you tap Paste. Toggleable in Settings.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Notifications &amp; Live Activities</span>
+                <span class="perm-tag">Status Only</span>
+              </div>
+              <p class="perm-desc">Shows live download progress on the Lock Screen / Dynamic Island and alerts you when background downloads finish.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">4</span>
+            <h2>Third-Party Tracking, Children's Privacy &amp; Updates</h2>
+          </div>
+          <ul class="clean-list">
+            <li><strong>No third-party tracking:</strong> MediaGrab integrates no ad networks, analytics SDKs, or user-profiling tools. We do not sell, rent, or share any data.</li>
+            <li><strong>Children's privacy:</strong> Because MediaGrab collects no personal information whatsoever, we do not knowingly collect data from children under 13 or any other age group.</li>
+            <li><strong>Changes to this policy:</strong> Any updates will be published on this page with an updated "Last updated" date above.</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="contact-card">
+        <div>
+          <h2>Questions or Feedback?</h2>
+          <p>If you have any questions about this Privacy Policy or how MediaGrab handles your privacy, feel free to reach out anytime.</p>
+        </div>
+        <a class="btn-primary" href="mailto:code.and.play.vn@gmail.com">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>code.and.play.vn@gmail.com</span>
+        </a>
+      </section>
+    </article>
+
+    <!-- VIETNAMESE -->
+    <article id="content-vi" class="hidden" lang="vi">
+      <header class="hero">
+        <div class="pill">
+          <span class="pill-dot" aria-hidden="true"></span>
+          <span>Riêng tư ngay từ thiết kế · Không thu thập dữ liệu</span>
+        </div>
+        <h1>Chính sách quyền riêng tư</h1>
+        <p class="hero-sub">
+          MediaGrab không có máy chủ riêng, không yêu cầu tài khoản và xử lý 100% trực tiếp trên iPhone và iPad của bạn.
+        </p>
+        <div class="updated">Cập nhật lần cuối: 13/12/2026</div>
+      </header>
+
+      <section class="highlights" aria-label="Tóm tắt quyền riêng tư">
+        <div class="highlight-card">
+          <div class="hi-icon green" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <div>
+            <h3>Không thu thập dữ liệu</h3>
+            <p>Không cần đăng nhập, không mã định danh cá nhân, không đồng bộ link lên đám mây.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3" />
+              <rect x="9" y="9" width="6" height="6" rx="1" />
+              <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+            </svg>
+          </div>
+          <div>
+            <h3>100% xử lý trên máy</h3>
+            <p>Quét trang, tải HLS và ghép luồng bằng AVFoundation đều chạy cục bộ.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <div>
+            <h3>Không gửi cookie Safari</h3>
+            <p>MediaGrab không bao giờ đọc hay gửi cookie, phiên đăng nhập Safari của bạn.</p>
+          </div>
+        </div>
+
+        <div class="highlight-card">
+          <div class="hi-icon green" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94" />
+              <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19" />
+              <line x1="1" y1="1" x2="23" y2="23" />
+            </svg>
+          </div>
+          <div>
+            <h3>Không quảng cáo &amp; theo dõi</h3>
+            <p>Không tích hợp SDK quảng cáo, công cụ phân tích hay chia sẻ dữ liệu bên thứ ba.</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="sections">
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">1</span>
+            <h2>Dữ liệu chỉ lưu trên thiết bị của bạn</h2>
+          </div>
+          <p>Mọi dữ liệu của ứng dụng nằm hoàn toàn trên iPhone hoặc iPad của bạn và không bao giờ được gửi cho chúng tôi:</p>
+          <ul class="clean-list">
+            <li><strong>File đã tải &amp; thư viện:</strong> File media đã lưu, lịch sử tải và tuỳ chọn theo từng trang (chế độ, chất lượng, bộ lọc) nằm trong bộ nhớ cục bộ của app và hiển thị trong ứng dụng Tệp (Files).</li>
+            <li><strong>Bộ đếm lượt tải miễn phí:</strong> Số lượt miễn phí đã dùng trên từng trang được lưu cục bộ trong App Group và Keychain của iOS để giữ nguyên khi cài lại app. Dữ liệu này không bao giờ rời khỏi máy.</li>
+            <li><strong>Nhật ký chẩn đoán:</strong> Lưu cục bộ 50 lần quét gần nhất (đã xoá toàn bộ tham số sau dấu <code>?</code> trong link) để hỗ trợ tra lỗi. Nhật ký không tự gửi đi và chỉ rời máy khi chính bạn bấm Chia sẻ.</li>
+            <li><strong>Trình duyệt trong app:</strong> Dấu trang và lịch sử (tối đa 100 trang gần nhất) lưu cục bộ, có thể tắt hoặc xoá bất cứ lúc nào trong <em>Dấu trang và lịch sử</em>. Cookie và phiên đăng nhập tự động bị xoá khi tắt app và không dùng chung với Safari.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">2</span>
+            <h2>Kết nối mạng</h2>
+          </div>
+          <p>MediaGrab chỉ kết nối trực tiếp từ thiết bị của bạn tới các địa chỉ sau:</p>
+          <ul class="clean-list">
+            <li><strong>Trang web bạn chọn quét hoặc tải:</strong> Khi bạn bấm tiện ích Safari, chia sẻ link, dán URL hoặc duyệt trong app, MediaGrab tải trang và file media trực tiếp từ máy chủ của trang đó — không kèm cookie hay thông tin đăng nhập Safari.</li>
+            <li><strong>Cập nhật gói công thức (GitHub Releases):</strong> Tải bản cập nhật bộ quy tắc có chữ ký số Ed25519 qua HTTPS để các trang hỗ trợ luôn hoạt động ổn định. Đây chỉ là yêu cầu tải file thông thường, không kèm dữ liệu cá nhân hay mã định danh.</li>
+            <li><strong>Mua hàng trong ứng dụng (Apple StoreKit):</strong> Giao dịch mua, dùng thử và khôi phục MediaGrab Pro do Apple xử lý hoàn toàn. Chúng tôi không nhìn thấy hay lưu thông tin thanh toán hoặc Tài khoản Apple của bạn.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">3</span>
+            <h2>Quyền truy cập trên thiết bị</h2>
+          </div>
+          <div class="perm-grid">
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Tiện ích mở rộng Safari</span>
+                <span class="perm-tag">Khi bạn bấm</span>
+              </div>
+              <p class="perm-desc">Chỉ đọc trang web đang mở khi bạn chủ động bấm vào biểu tượng MediaGrab trong Safari.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Thư viện Ảnh</span>
+                <span class="perm-tag">Chỉ thêm</span>
+              </div>
+              <p class="perm-desc">Chỉ dùng để lưu ảnh và video đã tải khi bạn yêu cầu. Ứng dụng không có quyền đọc thư viện Ảnh hiện có.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Bảng nhớ tạm (Clipboard)</span>
+                <span class="perm-tag">Tuỳ chọn</span>
+              </div>
+              <p class="perm-desc">Chỉ hỏi hệ thống xem nội dung có dạng link hay không; chỉ đọc nội dung khi bạn bấm Dán. Có thể tắt trong Cài đặt.</p>
+            </div>
+            <div class="perm-item">
+              <div class="perm-title">
+                <span>Thông báo &amp; Live Activities</span>
+                <span class="perm-tag">Trạng thái</span>
+              </div>
+              <p class="perm-desc">Hiển thị tiến độ tải trên Màn hình khoá / Dynamic Island và báo khi tải nền hoàn tất.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-head">
+            <span class="section-num">4</span>
+            <h2>Bên thứ ba, trẻ em &amp; thay đổi chính sách</h2>
+          </div>
+          <ul class="clean-list">
+            <li><strong>Không theo dõi bên thứ ba:</strong> MediaGrab không tích hợp mạng quảng cáo, SDK phân tích hay công cụ thu thập hành vi. Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu.</li>
+            <li><strong>Quyền riêng tư của trẻ em:</strong> Vì không thu thập bất kỳ dữ liệu cá nhân nào, ứng dụng không thu thập thông tin của trẻ em dưới 13 tuổi hay bất kỳ nhóm tuổi nào khác.</li>
+            <li><strong>Thay đổi chính sách:</strong> Mọi cập nhật sẽ được đăng tải trực tiếp tại trang này kèm ngày hiệu lực mới ở đầu trang.</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="contact-card">
+        <div>
+          <h2>Câu hỏi hoặc góp ý?</h2>
+          <p>Nếu bạn có bất kỳ thắc mắc nào về Chính sách quyền riêng tư hoặc cách MediaGrab bảo vệ dữ liệu của bạn, hãy liên hệ trực tiếp với chúng tôi.</p>
+        </div>
+        <a class="btn-primary" href="mailto:code.and.play.vn@gmail.com">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>code.and.play.vn@gmail.com</span>
+        </a>
+      </section>
+    </article>
+
+    <footer>
+      <span>© 2026 MediaGrab</span>
+      <div class="footer-links">
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+        <a href="mailto:code.and.play.vn@gmail.com">Support</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang, persist) {
+      const isVi = lang === 'vi';
+      document.documentElement.lang = isVi ? 'vi' : 'en';
+      document.title = isVi ? 'Chính sách quyền riêng tư — MediaGrab' : 'Privacy Policy — MediaGrab';
+      document.getElementById('content-en').classList.toggle('hidden', isVi);
+      document.getElementById('content-vi').classList.toggle('hidden', !isVi);
+      document.getElementById('btn-en').classList.toggle('active', !isVi);
+      document.getElementById('btn-vi').classList.toggle('active', isVi);
+      if (persist) {
+        try { sessionStorage.setItem('mg_privacy_lang', lang); } catch (e) {}
+      }
+    }
+
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('lang');
+      if (q === 'vi' || q === 'en') {
+        setLang(q, false);
+        return;
+      }
+      try {
+        const saved = sessionStorage.getItem('mg_privacy_lang');
+        if (saved === 'vi' || saved === 'en') {
+          setLang(saved, false);
+          return;
+        }
+      } catch (e) {}
+      if ((navigator.language || '').toLowerCase().startsWith('vi')) {
+        setLang('vi', false);
+      }
+    })();
+  </script>
+</body>
+</html>
