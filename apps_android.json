@@ -1,104 +1,122 @@
 [
   {
     "name": "Friend Kit",
-    "description": "Facebook Toolkit and Manager",
-    "icon": "https://cheryl1511.github.io/friend_kit.png",
-    "store_url": "https://apps.apple.com/vn/app/friend-kit/id6787303577"
-  },
-  {
-    "name": "Youtube Cleaner",
-    "description": "Hide ad, PiP, custom speed for Youtube",
-    "icon": "https://cheryl1511.github.io/tubecleaner.png",
-    "store_url": "https://apps.apple.com/vn/app/clean-tube/id6757726426"
-  },
-  {
-    "name": "Tube Control",
-    "description": "PiP, custom speed for Vimeo, TED..",
-    "icon": "https://cheryl1511.github.io/tubecontrol.png",
-    "store_url": "https://apps.apple.com/vn/app/tube-control-for-safari/id6757946219"
-  },
-  {
-    "name": "PiP Float",
-    "description": "Floating browser & multitask",
-    "icon": "https://cheryl1511.github.io/pip.png",
-    "store_url": "https://apps.apple.com/vn/app/pip-float-split-screen-multi/id6757326641"
-  },
-  {
-    "name": "Split Screen",
-    "description": "Multitasking & web browser",
-    "icon": "https://cheryl1511.github.io/split.png",
-    "store_url": "https://apps.apple.com/vn/app/multiwindow-dual-browser/id6757452082"
-  },
-  {
-    "name": "Dual Cam front & back",
-    "description": "Record videos with both 2 cameras",
-    "icon": "https://cheryl1511.github.io/dual_cam.png",
-    "store_url": "https://apps.apple.com/vn/app/dual-cam-front-back/id6757098667"
-  },
-  {
-    "name": "Dual Space - Multi Accounts",
-    "description": "App Cloner",
-    "icon": "https://cheryl1511.github.io/dual_space.png",
-    "store_url": "https://apps.apple.com/vn/app/dual-space-multi-accounts/id6756809042"
-  },
-  {
-    "name": "Search By Image",
-    "description": "Reverse image search",
-    "icon": "https://cheryl1511.github.io/search_by_img.png",
-    "store_url": "https://apps.apple.com/vn/app/reverse-image-search-ris/id6756606607"
-  },
-  {
-    "name": "Image Downloader",
-    "description": "Search and download images",
-    "icon": "https://cheryl1511.github.io/img_downloader.png",
-    "store_url": "https://apps.apple.com/vn/app/image-search-image-saver/id6756299277"
-  },
-  {
-    "name": "Birthday Exporter",
-    "description": "Facebook Birthday Exporter, Reminder",
-    "icon": "https://cheryl1511.github.io/birthday.png",
-    "store_url": "https://apps.apple.com/vn/app/birthday-exporter/id6744843307"
-  },
-  {
-    "name": "Delete Messages on Messenger",
-    "description": "Delete and Download Messenger Messages",
-    "icon": "https://cheryl1511.github.io/del_msg.png",
-    "store_url": "https://apps.apple.com/vn/app/delete-messages-on-messenger/id6743963451"
-  },
-  {
-    "name": "Remove Inactive Friends",
-    "description": "Unfriend non interactive Facebook friends",
-    "icon": "https://cheryl1511.github.io/fr_ranking.png",
-    "store_url": "https://apps.apple.com/vn/app/friend-ranking-removal/id6744241935"
-  },
-  {
-    "name": "Facebook Toolkit",
-    "description": "An app provides you with a powerful set of tools to help you experience and manage Facebook in the best way.",
-    "icon": "https://cheryl1511.github.io/social_clean.png",
-    "store_url": "https://apps.apple.com/app/clean-my-feed/id6745401921"
-  },
-  {
-    "name": "Who Deleted Me",
-    "description": "Find Who Unfriended Me on Facebook",
-    "icon": "https://cheryl1511.github.io/unfriend_finder.png",
-    "store_url": "https://apps.apple.com/vn/app/who-delete-me/id6743155210"
-  },
-  {
-    "name": "Video Saver",
-    "description": "Download Facebook Video",
-    "icon": "https://cheryl1511.github.io/video_saver.png",
-    "store_url": "https://apps.apple.com/vn/app/fvideo-saver/id6744525684"
-  },
-  {
-    "name": "Save My Pic",
-    "description": "One-click Facebook photo/video downloader for pages, profiles",
-    "icon": "https://cheryl1511.github.io/savepic.png",
-    "store_url": "https://apps.apple.com/vn/app/savemypic/id6753611918"
+    "description": "Facebook Toolkit and Manager.",
+    "icon": "https://play-lh.googleusercontent.com/sdH4iiwZlRWlt0ndJIrGzmgDcEAbqk2VW8xBZG8wzpcV_6hK4i1n4Rg9913pT4MRKORiK4JSF6HSRx2cu5aEleY",
+    "store_url": "https://play.google.com/store/apps/details?id=com.friendkit.messenger_message_manager"
   },
   {
     "name": "Auto Group Poster",
-    "description": "Automate posts to all your Facebook groups",
-    "icon": "https://cheryl1511.github.io/poster.png",
-    "store_url": "https://apps.apple.com/vn/app/auto-group-poster/id6753643170"
+    "description": "Auto post, comment to groups without human action.",
+    "icon": "https://play-lh.googleusercontent.com/cAJOrkxqiZxSdZPx06v0gEQMy-FCLB8a-SDtmOlw-vDwwNBMw3bv05EaFekpQqLhCFqLMCJluviXZJ-CGWF_itU",
+    "store_url": "https://play.google.com/store/apps/details?id=autoposter.social.free"
+  },
+  {
+    "name": "RedWipe - Post Cleaner",
+    "description": "Bulk delete Reddit posts & comments fast. Clean your history, protect privacy.",
+    "icon": "https://play-lh.googleusercontent.com/Y19EnhIQjAhYUeAMkZLteXTrTHdiTCFrCwBwm9KTKaY_WjwZ8uWoZBx3EC-svTf17OGk4FT4vnot1V7uytT6pQ",
+    "store_url": "https://play.google.com/store/apps/details?id=com.clean.unpost.vn"
+  },
+  {
+    "name": "Clean Cord",
+    "description": "Bulk Delete and Export Discord Messages",
+    "icon": "https://play-lh.googleusercontent.com/i7dxOkPSoL0KlassswKaL_ZzCiIHXDro6jDHFIBiGpINrgrjNzKUgSJrvTM_16l6mCrdHXrK8RL0JNJ54J-7",
+    "store_url": "https://play.google.com/store/apps/details?id=com.cleancord.dmchat"
+  },
+  {
+    "name": "ClipStash : Save Twitter Video",
+    "description": "An easy to use video downloader for X (formerly Twitter). No log-in required.",
+    "icon": "https://play-lh.googleusercontent.com/8-iTqSzIyNwnAI2N62qj0GFKa0YhyZBV3dZBLMboZRjHr34KTTnmgudJ42WHHyhhuyZqVq3ojdQT8OcfIK6_YQ",
+    "store_url": "https://play.google.com/store/apps/details?id=com.clipstash.photo_video_saver"
+  },
+  {
+    "name": "Fonts Emojis Keyboard",
+    "description": "Express yourself the way you want, with beautiful Fonts keyboard",
+    "icon": "https://play-lh.googleusercontent.com/i-5PW6Nq7wFKWvXA_WGTCwCDPfH3CbXRIRKqIy20NlG00VFexi2O3ryMblrOsHrwJe9ckmohJRHA7hb_rPoGoTE",
+    "store_url": "https://play.google.com/store/apps/details?id=com.emoji.fonts.keyboard.vn"
+  },
+  {
+    "name": "Fake GPS Joystick and Route",
+    "description": "Fake GPS Free - Be anywhere else in the world",
+    "icon": "https://play-lh.googleusercontent.com/cJjnrOxK4N-U3kIkqAFKkJcLcQHfJpVqCfw4MD73Zo2_BMNW18wTD4FAi_9dM6lZwE9NK20cX_y1LdR40lsezc8",
+    "store_url": "https://play.google.com/store/apps/details?id=com.fakegps.fakelocation"
+  },
+  {
+    "name": "FeedSort: Sort & Export Videos",
+    "description": "Sort TikTok and Instagram profiles by likes, views and comments. Export to CSV.",
+    "icon": "https://play-lh.googleusercontent.com/0BnEbdxTXeACtDFJaJLdM0GhG8DPIK1N1_rYombNF0AeEMN4eugQicsPSkg3kLjWnGahDIHNHcjBFgvuVtcG7ec",
+    "store_url": "https://play.google.com/store/apps/details?id=com.feedsort.toksort"
+  },
+  {
+    "name": "Unfollower Tracker",
+    "description": "See who unfollows you back and who unfollows you on Instagram.",
+    "icon": "https://play-lh.googleusercontent.com/llfhhbrEQqjDnkxCFVQ_JnJb9sfRKuyAJ-e5aRfGCnblcAFspxj9dwBc6Y1hypq9lms78Y2gHKhUHAcFsGGWZw",
+    "store_url": "https://play.google.com/store/apps/details?id=com.followertracker.unfollowers"
+  },
+  {
+    "name": "Stylish Text Pro",
+    "description": "Stylish Text - Write and send Stylish Text and Art",
+    "icon": "https://play-lh.googleusercontent.com/mHkiodo7dpwVGLjLMWJ_01cANL9Bgfc3lU8-9Ugkjd5kSt8P6v0KoZIaQIKdogMUeaZxFypfZU30wnyapHWYTQ",
+    "store_url": "https://play.google.com/store/apps/details?id=com.stylist.textstyle.paid"
+  },
+  {
+    "name": "LikeDrop: Remove Like",
+    "description": "Remove Like and Saved videos TikTok",
+    "icon": "https://play-lh.googleusercontent.com/N5oEWivQ4GkRVp-cuAJWVrk3F4vN1W3pViVFG1LZD8LVbdLg3UFDpAbJ4rgra5i61ieRp5KtQ3_RcxPcZeYB",
+    "store_url": "https://play.google.com/store/apps/details?id=com.unlike.likeremove"
+  },
+  {
+    "name": "CleanMyX",
+    "description": "Bulk delete old tweets and bulk unfollow",
+    "icon": "https://play-lh.googleusercontent.com/9gtww0rb1LT97gPA2yqd8aemEZ4op8MpmtklTytwcV5zhC-YRNzr9XeMYwJvMl_KcPqeaTqvN7RSPGW1kP3h_g",
+    "store_url": "https://play.google.com/store/apps/details?id=com.unpost.cleaner.x_cleaner"
+  },
+  {
+    "name": "UnTok: Repost Remover",
+    "description": "Clear TikTok Reposted Videos.",
+    "icon": "https://play-lh.googleusercontent.com/vbK5ZtoKu0o5GIhzqQq66kTM2lSoDc8ico6u5xqCOLOb1nEwey6D9zIMcL2QADO4B3EpZDh6H_N0EmeLoAIK4A",
+    "store_url": "https://play.google.com/store/apps/details?id=com.unrepost.unrepost"
+  },
+  {
+    "name": "DMClear",
+    "description": "Unsend, Clean and Save Instagram Chats",
+    "icon": "https://play-lh.googleusercontent.com/4c5PC1C8xgMjAnhx4bk7-wx5sw07RNfRJbtK7HMth7jSV8n5DZx2e8TWmaKlRzt6C3xG6slIeu-mjDypeGv_",
+    "store_url": "https://play.google.com/store/apps/details?id=com.unsend.dmclear.vn"
+  },
+  {
+    "name": "Bulk Photos Videos Downloader",
+    "description": "Ultimate Bulk Social Photos Videos Stories Downloader",
+    "icon": "https://play-lh.googleusercontent.com/ehlZRnkcFI0TR2ChgOoDyf4x66tpOVo3HnI24t7q8w3RFM-aWKLrAh9CT_Zu5wc2floYTGdX74SFISRUVOMoYw",
+    "store_url": "https://play.google.com/store/apps/details?id=fb.album.photo.downloader"
+  },
+  {
+    "name": "Grid Maker - Photo Splitter",
+    "description": "Slice your picture into grid",
+    "icon": "https://play-lh.googleusercontent.com/frOnynKHsnYsh4vYRVnDNtG1r60TiidImX_fs9zBIL-ViiXXdmvWW_TGd7IbHvgP96TGDuOla1zjiFdR98o38w",
+    "store_url": "https://play.google.com/store/apps/details?id=instagrid.cutter.split.free"
+  },
+  {
+    "name": "Unfriend Finder",
+    "description": "Keep track of who unfriends you on Facebook!",
+    "icon": "https://play-lh.googleusercontent.com/TZevMAQOK185-Mf-MyNEJouB9ETO9t4dh9HZTyqJzLDgiQvY9EGTmSZJ0rJ6OV7UkeDcpH9dFiRrwtKnV7OUKw",
+    "store_url": "https://play.google.com/store/apps/details?id=unfriend.friendstrackerfree.vn"
+  },
+  {
+    "name": "Delete Messenger Messages",
+    "description": "Delete multiple conversations and messages on Facebook Messenger with one click",
+    "icon": "https://play-lh.googleusercontent.com/xAJBCOVOJjeVbGmQcKlczj_iD3kNPP6JPaFIOMjLVAjqWIfxhe2lI7m_dB9gzlBMyvm1Ntm__p5nw6s1_sdICO4",
+    "store_url": "https://play.google.com/store/apps/details?id=vn.del.msg.free"
+  },
+  {
+    "name": "Friend Request Manager",
+    "description": "Accept, delete Facebook friend request",
+    "icon": "https://play-lh.googleusercontent.com/Fd6U-OdkI-fu7cwYv2jNpj5vqqeYPKXYVt9BxDCFpbPyooVpbQHPxvI4aYHuviAJWz7wMMDpokMEgQ4aCI71",
+    "store_url": "https://play.google.com/store/apps/details?id=vn.friend.request.manager.free"
+  },
+  {
+    "name": "Friend Ranking & Removal",
+    "description": "Remove non-interactive Facebook friends",
+    "icon": "https://play-lh.googleusercontent.com/_2yh_FnT5KI7RVJiz8h7XyJSMHu6Y8EA1wE9MuMQFtyZhUIn7e_lRVd7NlXK_oC7SQP2fWLPFZkM_B89yrYbGg",
+    "store_url": "https://play.google.com/store/apps/details?id=vn.unfriend.ranking.free"
   }
 ]
