@@ -100,5 +100,113 @@
     "description": "Automate posts to all your Facebook groups",
     "icon": "https://cheryl1511.github.io/poster.png",
     "store_url": "https://apps.apple.com/vn/app/auto-group-poster/id6753643170"
+  },
+  {
+    "name": "CleanCord - Delete Messages",
+    "description": "Bulk delete & export your Discord messages",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/e4/31/04e431ee-4f72-330d-c9ca-377c81c1d9fa/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/cleancord-delete-messages/id6777268914"
+  },
+  {
+    "name": "CleanDit - Post Cleaner",
+    "description": "Bulk delete your Reddit posts and comments",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/b4/35/35b43507-1ee5-be04-cd63-c054236cc67c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/cleandit-post-cleaner/id6791050865"
+  },
+  {
+    "name": "CleanMyX",
+    "description": "Bulk delete X (Twitter) posts without deleting account",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/1d/92/2c1d92d8-2f11-8373-5046-48df36f4ba72/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/cleanmyx/id6833737338"
+  },
+  {
+    "name": "ClipStash - Twitter Bookmarks",
+    "description": "Bookmark and organize X (Twitter) posts",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/1b/90/f01b9050-99e7-8c4a-6e17-d0567faa613b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/clipstash-twitter-bookmarks/id6792980729"
+  },
+  {
+    "name": "DMClear - DM Manager",
+    "description": "Manage and delete Instagram direct messages",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/7b/43/5c7b43c9-38b0-ae1a-7a3d-6d04415f97d5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/dmclear-dm-manager/id6773623105"
+  },
+  {
+    "name": "FeedSorter for TikTok & Reels",
+    "description": "Sort, analyze & export TikTok and Reels videos",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/ee/62/08ee62c1-f7aa-63e7-adf7-0a2d9c6196e0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/feedsorter-for-tiktok-reels/id6779908648"
+  },
+  {
+    "name": "HighlightAnywhere – Copy Web",
+    "description": "Highlight, copy and annotate any webpage in Safari",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/86/89/f58689dd-a8c5-e7f4-f8d5-056c5ffc5dfc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/highlightanywhere-copy-web/id6760869969"
+  },
+  {
+    "name": "ImageGrab for Safari",
+    "description": "Extract and download images from any webpage",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/b0/05/d3b005ed-5088-c4c0-fbad-34bd37d91f18/AppIcon-1x_U007epad-0-4-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/imagegrab-for-safari/id6760608169"
+  },
+  {
+    "name": "Keyword Search - Custom Engine",
+    "description": "Custom search engines & keywords for Safari",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/66/5c/12665cef-6d2a-43ac-da09-18833af12b9a/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/keyword-search-custom-engine/id6762498984"
+  },
+  {
+    "name": "Likes Pro: Social Counter",
+    "description": "Real-time social follower counts and likes",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/d5/a6/6dd5a6c3-4e99-2b6f-a300-7370fa2e8b57/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/likes-pro-social-counter/id6760243643"
+  },
+  {
+    "name": "MapChoice for Safari",
+    "description": "Choose your preferred maps app in Safari",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/92/f9/7092f988-0f56-623e-9302-4bbc920adf3e/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/mapchoice-for-safari/id6758934735"
+  },
+  {
+    "name": "Photo Poses - Photo Ideas",
+    "description": "Photo poses and photoshoot ideas",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/51/b6/af51b6b7-6122-2196-fe17-fd515ade9bf4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/photo-poses-photo-ideas/id6751258509"
+  },
+  {
+    "name": "QuickScroll for Safari",
+    "description": "Auto scroll web pages in Safari",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/d5/00/ead500b8-d9ec-421e-e56f-ba2287d5c6fa/AppIcon-1x_U007epad-0-4-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/quickscroll-for-safari/id6759132470"
+  },
+  {
+    "name": "Redirectly: URL Cleaner",
+    "description": "Clean tracking and redirect from URLs",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/38/15/82381575-c9b4-2e2c-6e58-d20315f4c98e/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/redirectly-url-cleaner/id6761324271"
+  },
+  {
+    "name": "RefreshMate",
+    "description": "Auto refresh and detect web content changes",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/4b/90/6e4b90c2-0c58-c939-1b4a-6b7686abcb9c/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/refreshmate/id6758886610"
+  },
+  {
+    "name": "TabUndo: Private & Restore",
+    "description": "Undo closed tabs & private mode for Safari",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/56/6f/b2566f08-835d-a35e-01f2-635c568157f6/AppIcon-1x_U007epad-0-4-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/tabundo-private-restore/id6759417446"
+  },
+  {
+    "name": "TwinLens: Dual Video Recorder",
+    "description": "Record videos with dual cameras",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/8f/51/ee8f51f1-f333-8785-a54f-6cfa4a3a1d47/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/twinlens-dual-video-recorder/id6763481385"
+  },
+  {
+    "name": "UnTok: Repost Remover",
+    "description": "Remove all your reposted TikTok videos",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/c9/4e/0bc94e2a-b1fb-da0c-2e80-0b7fc0226888/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "store_url": "https://apps.apple.com/vn/app/untok-repost-remover/id6772475570"
   }
 ]
