@@ -1,0 +1,14 @@
+{
+  "ios": {
+    "name": "Friend Kit",
+    "description": "Facebook Toolkit Manager",
+    "icon": "https://cheryl1511.github.io/friend_kit.png",
+    "store_url": "https://apps.apple.com/us/app/friend-kit/id6787303577"
+  },
+  "android": {
+    "name": "Friend Kit",
+    "description": "Facebook Toolkit Manager",
+    "icon": "https://cheryl1511.github.io/friend_kit.png",
+    "store_url": "com.friendkit.messenger_message_manager"
+  }
+}
